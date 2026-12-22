@@ -1,0 +1,4 @@
+  PID TTY          TIME CMD
+12519 pts/0    00:00:00 /data/data/com.termux/files/usr/bin/bash
+19150 pts/0    00:00:00 ./scripts/health-check.sh
+19155 pts/0    00:00:00 ps

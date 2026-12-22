@@ -1,0 +1,1 @@
+Linux localhost 5.15.189-android13-8-33494060 #1 SMP PREEMPT Tue Jul 7 07:24:20 UTC 2026 aarch64 Android
